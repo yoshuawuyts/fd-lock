@@ -1,8 +1,9 @@
 use std::io;
 use std::mem;
 
-use windows_sys::Win32::Foundation::BOOL;
 use windows_sys::Win32::System::IO::OVERLAPPED;
+
+type BOOL = i32;
 
 /// A wrapper around `OVERLAPPED` to provide "rustic" accessors and
 /// initializers.
